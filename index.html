@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Julia 💙</title>
+
+<style>
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background:#0b1d3a;
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+.container{
+padding:40px 20px;
+}
+
+button{
+background:#1e3a8a;
+color:white;
+border:none;
+padding:15px 25px;
+font-size:18px;
+border-radius:15px;
+cursor:pointer;
+}
+
+button:hover{
+background:#162d6b;
+}
+
+.carta{
+display:none;
+background: rgba(0,0,0,0.5);
+padding:25px;
+border-radius:20px;
+margin:20px auto;
+max-width:650px;
+line-height:1.6;
+}
+
+.fotos{
+display:none;
+}
+
+.card{
+background: rgba(0,0,0,0.4);
+padding:20px;
+border-radius:20px;
+margin:25px auto;
+max-width:600px;
+}
+
+img{
+width:100%;
+border-radius:15px;
+margin-bottom:15px;
+}
+
+.heart{
+position:fixed;
+bottom:-10px;
+color:#1e40af;
+animation: subir linear infinite;
+}
+
+@keyframes subir{
+0%{transform:translateY(0);opacity:1;}
+100%{transform:translateY(-100vh);opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Para você 💙</h1>
+
+<button onclick="abrirCarta()">Aperte aqui</button>
+
+<div class="carta" id="carta">
+
+<p>
+Bom meu amor essa é a primeira vez q coloco todos meus conhecimentos em TI pra te fazer isso kkkkkk.
+Meu amor vc chegou na minha vida em um momento em q eu nn estava a procura d alguem e eu tinha desistido,
+até então por conta d eu sempre ser jogado como segunda opiçao, deixado d lado lembrado só quando precisava d algo
+e tipo nesse meio caminho eu criei uma especie d armadura q evita d eu sentir tanta dor como antes,
+só q com vc eu to tirando aos poucos essa proteção, teve um dia q coloquei ela d volta, mas tou retirando novamente,
+mas isso não vem ao caso, meu amor saiba q eu te amo muito, q te quero mais q tudo nesse mundo,
+eu realmente te quero muito minha vida,
+EU TE AMOOOOOOOOOOOOOOOOOO ❤️❤️❤️❤️❤️❤️❤️❤️
+cada letra do seu nome, cada fio do seu cabelo, cada parte do seu corpo,
+seu sorriso, seus olhos, sua boca q mdss q vontade doida d te beijar vc nn faz ideia,
+meu amor as vezes posso ser um pouco exagerado d mais, mas é q me preucupo muito com vc bb,
+eu te amooooooooooooooooooooooo muitoooooooooooooooooooooo
+minha Juliaaaaaaaa ❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️
+</p>
+
+<br>
+<button onclick="mostrarFotos()">Ver nossas memórias</button>
+
+</div>
+
+<div class="fotos" id="fotos">
+
+<div class="card">
+<img src="foto1.jpeg">
+<p>
+Primeira foto... essa foto sua meu amor, é uma das que mais mexe comigo,
+até porque você está com um vestido lindo, seu sorrisinho ali de canto me quebra no meio.
+Até então sua foto está na minha tela de bloqueio,
+essa foto me deixa fraco. Te amo minha vida. ❤️
+</p>
+</div>
+
+<div class="card">
+<img src="foto2.jpeg">
+<p>
+Esses olhinhos que meu Deus... se me olhar de um jeito eu perco até a reta de onde eu tô.
+Eu amo tanto seus olhos meu amor, que você não faz ideia.
+Te amo demais minha braquinha, esses olhinhos derretem meu coração bb. 💙
+</p>
+</div>
+
+<div class="card">
+<img src="foto3.jpeg">
+<p>
+Rostinho sério dela... quem vê assim acha que é a mulher mais brava do mundo,
+mas só eu sei o quanto você se faz de forte, difícil e independente.
+Briga comigo pra não comprar as coisas, mas tem um coraçãozinho tão bom.
+Você inteira bb é perfeita, te amo muito minha braquinha. 😍
+</p>
+</div>
+
+<div class="card">
+<img src="foto4.jpeg">
+<p>
+Dia que ela queimou os dedinhos... nesse dia fiquei muito preocupado com você meu amor.
+Apesar de naquele tempo nós só estarmos conversando na amizade né...
+mas né kkkkkkkkkk 💙
+</p>
+</div>
+
+</div>
+
+</div>
+
+<script>
+function abrirCarta(){
+document.getElementById("carta").style.display="block";
+}
+
+function mostrarFotos(){
+document.getElementById("fotos").style.display="block";
+}
+
+function criarCoracao(){
+const coracao=document.createElement("div");
+coracao.classList.add("heart");
+coracao.innerHTML="💙";
+coracao.style.left=Math.random()*100+"vw";
+coracao.style.fontSize=(Math.random()*20+10)+"px";
+coracao.style.animationDuration=(Math.random()*3+2)+"s";
+document.body.appendChild(coracao);
+
+setTimeout(()=>{
+coracao.remove();
+},5000);
+}
+
+setInterval(criarCoracao,100);
+</script>
+
+</body>
+</html>
